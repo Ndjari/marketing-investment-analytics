@@ -1,0 +1,11 @@
+archive_local/
+
+__pycache__/
+.ipynb_checkpoints/
+
+*.pyc
+*.pyo
+
+.env
+
+*.pbix.autosave
